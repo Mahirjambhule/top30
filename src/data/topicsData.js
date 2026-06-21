@@ -1112,6 +1112,165 @@ export const topicsData = {
     ],
   },
 
+  hr: {
+    title: "Behavioral & HR",
+    description:
+      "Master the STAR method, situational conflict resolution, career alignment, and authentic behavioral communication strategies.",
+    icon: "🤝",
+    questions: [
+      {
+        id: 1,
+        q: "Tell me about yourself.",
+        a: "This is not an invitation to recite your entire resume chronological history. Instead, use the **Present-Past-Future** framework to keep it tight, compelling, and relevant:\n\n* **Present:** Start with a brief, high-level summary of your current role, your core technical focus, and a recent major achievement. *(e.g., 'I am a frontend developer specializing in React, currently building responsive web apps that focus on user performance.')*\n* **Past:** Mention how you got there—your background, key transition milestones, or a project that defined your trajectory. *(e.g., 'Before this, I spent two years developing my skills in JavaScript architectures, where I led the migration of a legacy system.')*\n* **Future:** Conclude with why you are sitting in this interview. Connect your career goals directly to the opportunities at this specific company. *(e.g., 'I am looking to take my next step at a company like yours that values clean UI architecture and high-performance scaling.')*",
+      },
+      {
+        id: 2,
+        q: "Why do you want to work at this company?",
+        a: "Generic flattery (like 'you are a great tech company') falls flat. To stand out, customize your answer by researching **three specific connection points** before the interview:\n\n* **The Product/Mission:** Mention a specific product, feature, or company goal that genuinely excites you, and explain why you want to contribute to it.\n* **The Tech Stack/Engineering Culture:** Show appreciation for their engineering values. If you know they advocate for open-source, strict testing pipelines, or microservices, align that with your own professional values.\n* **Growth & Value:** Frame your answer as a mutual win. Don't just say what the company can do for your resume; explain how your specific skills (e.g., optimizing databases or building clean UI) can directly help solve their current challenges.",
+      },
+      {
+        id: 3,
+        q: "What are your greatest strengths?",
+        a: "Avoid listing generic adjectives like 'hardworking' or 'perfectionist'. Instead, pick **one or two concrete professional traits** and back them up with a mini-proof statement:\n\n* **Trait + Evidence:** If your strength is fast adaptability, prove it. *(e.g., 'My greatest strength is my ability to rapidly pick up new technologies and apply them to production. In my last role, when we needed to pivot to a GraphQL backend, I self-learned the framework and successfully refactored our primary data flows within two weeks.')*\n* **The Impact:** Always tie your strength back to the business value. Show that your skill directly saves time, reduces bugs, or helps the team collaborate more smoothly.",
+      },
+      {
+        id: 4,
+        q: "What is your greatest weakness?",
+        a: "Never say 'I have no weaknesses' or use cliché fake weaknesses like 'I work too hard.' HR managers see right through those. Instead, share a **genuine, non-critical area of development** and immediately explain the active steps you are taking to fix it:\n\n* **Step 1: Identify a real, soft weakness.** *(e.g., 'In the past, I struggled with public speaking and presenting my architectural designs to large, non-technical audiences.')*\n* **Step 2: Show the active correction plan.** *(e.g., 'To improve this, I actively volunteered to host our team's weekly technical sprint demos. This forced me to practice translating complex code logic into simple terms.')*\n* **Step 3: Show the positive progress.** *(e.g., 'While I still get slightly nervous, I am now much more comfortable leading design discussions and answering questions on the fly.')*",
+      },
+      {
+        id: 5,
+        q: "Tell me about a time you had a conflict with a coworker.",
+        a: "Interviews use this question to check your empathy and professionalism under pressure. Use the **STAR method** to show a constructive resolution:\n\n* **Situation:** Describe a professional disagreement, keeping it objective and free of personal attacks. *(e.g., 'During a release cycle, a senior teammate and I disagreed on whether to use a third-party library or write a custom utility for data filtering.')*\n* **Task:** Identify the shared goal. *(e.g., 'We both wanted a highly performant, bug-free implementation, but had different approaches to code maintenance.')*\n* **Action:** Show active listening and collaboration. *(e.g., 'Instead of arguing, I invited them to a quick pairing session. We benchmarked both approaches side-by-side, analyzing bundle sizes and execution speeds. I listened to their concerns about dependency bloating.')*\n* **Result:** Show the positive outcome. *(e.g., 'We decided to write a lightweight custom utility. It kept our bundle size small, and the process strengthened our working relationship because we focused on objective metrics rather than opinions.')*",
+      },
+      {
+        id: 6,
+        q: "Tell me about a time you failed and how you handled it.",
+        a: "Failure is an inevitable part of software engineering. HR wants to see if you take extreme ownership of your mistakes and use them as learning opportunities:\n\n* **The Mistake:** Explain a genuine professional mistake clearly and without making excuses. *(e.g., 'In my early days, I accidentally pushed a configuration change that broke our authentication system on production for 15 minutes.')*\n* **The Immediate Action:** Show rapid problem-solving, integrity, and communication. *(e.g., 'I didn't try to hide it. I immediately alerted my tech lead, rolled back the commit to restore service, and investigated the root cause.')*\n* **The Preventive Lesson:** Explain what systemic changes you implemented to ensure the mistake never happens again. *(e.g., 'I realized our local testing suite didn't match production environments. I updated our CI/CD pipeline to run automated pre-deploy checks on a staging mirror. This incident taught me the value of robust deployment safeguards.')*",
+      },
+      {
+        id: 7,
+        q: "Why are you leaving your current job?",
+        a: "The golden rule of career transitions: **Always run toward something, never away from something.** Keep your explanation entirely positive and future-focused:\n\n* **Never badmouth your past employer,** manager, or teammates. It is a major red flag that suggests you might be difficult to work with.\n* **Frame it as a desire for growth.** *(e.g., 'I have learned a tremendous amount at my current company managing database migrations, but I am looking to step into a role where I can take on more ownership of frontend user experiences and scale applications to larger audiences.')*",
+      },
+      {
+        id: 8,
+        q: "Where do you see yourself in 5 years?",
+        a: "The company wants to see if your career path aligns with their business trajectory, ensuring you won't leave after six months. Structure your response around **skill mastery and scope of impact**:\n\n* **Year 1-2:** Focus on mastering their product domain, contributing clean code, and becoming a reliable pillar of the team.\n* **Year 3-5:** Focus on taking on more architectural ownership, mentoring junior developers, and helping design scalable systems. *(e.g., 'In five years, I see myself as a senior engineer or technical lead, helping architect robust web systems while mentoring incoming developers. My goal is to become a deep domain expert on your platform.')*",
+      },
+      {
+        id: 9,
+        q: "Tell me about a time you had to work under a tight deadline.",
+        a: "This question evaluates your prioritization, stress management, and expectation-setting skills:\n\n* **Situation:** Describe a project that faced a sudden, realistic deadline squeeze. *(e.g., 'An enterprise client requested an early launch of our analytics dashboard with only one week's notice.')*\n* **Task:** Identify the core challenge—you couldn't build everything perfectly in that timeframe.\n* **Action:** Show strategic planning and communication. *(e.g., 'I organized a meeting with our product manager to define the absolute Minimum Viable Product (MVP). We agreed to ship the core charts first and defer advanced exports. I then organized daily standups to unblock my team.')*\n* **Result:** Focus on delivery and lessons learned. *(e.g., 'We delivered the core MVP successfully on time. The client was thrilled, and we scheduled the remaining features for the next sprint, proving that clear scope management is key under pressure.')*",
+      },
+      {
+        id: 10,
+        q: "How do you handle constructive criticism or negative feedback?",
+        a: "Show that you have a growth mindset and view feedback as a valuable tool for professional development, not as a personal attack:\n\n* **Your Philosophy:** *(e.g., 'I view feedback as a direct shortcut to improving my engineering skills. I try to separate my ego from my code.')*\n* **A Real Example:** Describe a time you received tough feedback (like a critical code review) and welcomed it. *(e.g., 'In a previous project, a senior engineer left several notes on my pull request pointing out redundancy in my API wrappers.')*\n* **The Reaction:** *(e.g., 'Instead of getting defensive, I reached out to them to understand their approach. I refactored the wrappers based on their feedback, which reduced our code complexity and made me a better developer.')*",
+      },
+      {
+        id: 11,
+        q: "Tell me about a time you took the lead on a project.",
+        a: "You do not need an official manager title to show leadership. Leadership is about taking ownership, organizing resources, and helping others succeed:\n\n* **Situation:** *(e.g., 'Our team was struggling with slow load times on our landing page, which was hurting conversions.')*\n* **Task:** *(e.g., 'Nobody was officially assigned to fix it, so I stepped up to coordinate our optimization efforts.')*\n* **Action:** *(e.g., 'I set up performance profiling tools, identified our massive image assets as the primary bottleneck, and assigned specific tasks to team members based on their strengths (e.g., setting up lazy loading, configuring image CDNs).')*\n* **Result:** *(e.g., 'We cut our page load times in half, which led to a 15% increase in user sign-ups. Taking ownership of that process helped build a culture of performance-driven development on our team.')*",
+      },
+      {
+        id: 12,
+        q: "What do you do when you don't know the answer to a technical problem?",
+        a: "No engineer knows everything. HR wants to see that you have a logical, independent troubleshooting process before you ask for help:\n\n* **Step 1: Systematic Investigation:** *(e.g., 'I start by isolating the bug, reading local error logs, and searching through internal docs, StackOverflow, or official API guides.')*\n* **Step 2: Time-Boxed Attempt:** *(e.g., 'I try to debug the issue myself for a set time, typically 30 to 45 minutes, testing different hypotheses.')*\n* **Step 3: Collaborative Resolution:** *(e.g., 'If I am still stuck, I reach out to a teammate. When I ask for help, I don't just say \"it's broken.\" I present what I've discovered, what I've tried, and where I suspect the bottleneck is, respecting their time.')*",
+      },
+      {
+        id: 13,
+        q: "How do you prioritize tasks when everything seems urgent?",
+        a: "Show that you have a structured framework for managing workload spikes rather than just working longer hours:\n\n* **The Framework:** Explain how you evaluate tasks using an urgency/impact matrix (like the Eisenhower Matrix). *(e.g., 'I classify tasks based on their business impact and technical urgency. Critical production bugs always take priority, followed by blocker dependencies for teammates.')*\n* **Communication:** *(e.g., 'If my task list becomes unmanageable, I don't guess. I schedule a quick alignment meeting with my project manager to review priorities and negotiate deadlines, ensuring we deliver what matters most.')*",
+      },
+      {
+        id: 14,
+        q: "Tell me about a time you had to adapt to a sudden change in a project.",
+        a: "Software requirements can pivot overnight. HR wants to see if you can handle uncertainty with a calm, analytical attitude:\n\n* **Situation:** *(e.g., 'We were halfway through integrating a specific payment API when our business team decided to switch to a different provider due to pricing changes.')*\n* **Task:** *(e.g., 'We had to throw away several days of integration work and start fresh without pushing back our launch date.')*\n* **Action:** *(e.g., 'Instead of complaining, I organized a quick session to map out the common interfaces between both APIs. I refactored our code to use an adapter design pattern, making our system independent of the underlying payment provider.')*\n* **Result:** *(e.g., 'We integrated the new provider successfully and finished on schedule. This change taught me to always build flexible integration layers, making our codebase much more resilient to future shifts.')*",
+      },
+      {
+        id: 15,
+        q: "Do you prefer working independently or in a team?",
+        a: "The ideal answer shows that you are a balanced developer who can excel in both collaborative and individual settings:\n\n* **The Team Player:** *(e.g., 'I love collaborating with a team during brainstorming sessions, system design discussions, and code reviews, where sharing diverse perspectives helps us build better systems.')*\n* **The Focused Contributor:** *(e.g., 'At the same time, once the technical plan is clear, I can work highly independently, diving deep into code construction and delivering my features with minimal supervision.')*",
+      },
+      {
+        id: 16,
+        q: "Describe your ideal work environment.",
+        a: "Keep your answer professional and focused on team culture and working styles rather than office perks:\n\n* **Key Pillars:** Focus on trust, collaboration, and learning. *(e.g., 'My ideal work environment is one built on psychological safety and open communication, where team members feel comfortable sharing constructive feedback and discussing mistakes openly.')*\n* **Engineering Standards:** *(e.g., 'I appreciate a culture that values clean code, robust testing, and continuous learning, where we work together to solve complex problems and grow as engineers.')*",
+      },
+      {
+        id: 17,
+        q: "How do you handle stress or burnout?",
+        a: "Show that you have a mature, self-aware approach to maintaining long-term productivity and work-life balance:\n\n* **Self-Regulation:** *(e.g., 'I manage stress by maintaining clear organizational habits, like planning my week ahead and tracking my tasks closely in Jira.')*\n* **Active Recovery:** *(e.g., 'When I feel a wave of burnout coming, I step away from the keyboard for a short walk to clear my head. Outside of work, I make sure to unplug completely and focus on hobbies, which helps me return to work with fresh energy and focus.')*",
+      },
+      {
+        id: 18,
+        q: "Tell me about a time you disagreed with a manager's decision.",
+        a: "This question tests your professional communication and maturity. You must show that you can 'disagree and commit' respectfully:\n\n* **Situation:** *(e.g., 'My manager wanted to skip writing unit tests for a fast-moving feature launch to save time.')*\n* **Task:** *(e.g., 'I wanted to launch quickly too, but I knew skipping tests would create technical debt and bugs down the line.')*\n* **Action:** *(e.g., 'I didn't argue in public. Instead, I scheduled a brief 1-on-1 meeting. I presented a quick list of our most critical execution paths and suggested a compromise: we would write tests for just those core paths, taking only a few extra hours.')*\n* **Result:** *(e.g., 'They appreciated the compromise and approved the extra hours. We launched on time with zero production bugs, showing that presenting constructive alternatives is key to aligning with stakeholders.')*",
+      },
+      {
+        id: 19,
+        q: "What are your salary expectations?",
+        a: "Avoid giving a single, rigid number too early. Instead, state a researched market range based on your experience and focus on the complete package:\n\n* **The Strategy:** *(e.g., 'Based on my research for React developer roles with my level of experience in this region, I am looking for a salary in the range of X to Y.')*\n* **Flexibility:** *(e.g., 'However, compensation is only one part of the equation for me. I am highly interested in the overall package, including growth opportunities, benefits, and team culture, and I am very open to finding a mutually beneficial arrangement.')*",
+      },
+      {
+        id: 20,
+        q: "Tell me about a time you went above and beyond for a client or project.",
+        a: "Showcase your ownership mindset and commitment to quality:\n\n* **Situation:** *(e.g., 'Right before launching a client's product catalog dashboard, we noticed our data queries were loading slowly on low-end mobile devices.')*\n* **Task:** *(e.g., 'The system was technically functional, but the user experience on mobile was poor.')*\n* **Action:** *(e.g., 'Even though my core features were finished, I spent my evening profiling the query execution paths. I identified a missing database index and set up a lightweight virtualized list to render only visible items on the screen.')*\n* **Result:** *(e.g., 'We reduced the dashboard's rendering time on mobile from 4 seconds to under 1 second. The client was incredibly impressed with the responsive feel, showing that paying attention to performance details pays off.')*",
+      },
+      {
+        id: 21,
+        q: "How do you keep your technical skills up to date?",
+        a: "Show that you are a proactive, curious developer with a structured habit for continuous learning:\n\n* **Your Sources:** Mention high-quality engineering blogs, newsletters, books, or platforms you follow. *(e.g., 'I follow tech newsletters like Bytes and read engineering blogs from companies like Netflix and Vercel to see how they solve scaling challenges.')*\n* **Practical Application:** *(e.g., 'Reading alone isn't enough for me. When I learn about a new design pattern or hook optimization technique, I build quick prototype applications to test them in practice, keeping my hands-on skills sharp.')*",
+      },
+      {
+        id: 22,
+        q: "What makes you unique compared to other candidates?",
+        a: "Combine your technical skills with your soft skills to show your well-rounded value as an engineer:\n\n* **The Pitch:** *(e.g., 'What sets me apart is my ability to bridge the gap between technical architecture and user experience.')*\n* **The Explanation:** *(e.g., 'Many developers focus entirely on writing code. While I love building highly performant systems, I also keep user experience and business goals in mind. I write code that is clean and maintainable for my team, while ensuring our final product is intuitive and fast for the user.')*",
+      },
+      {
+        id: 23,
+        q: "Tell me about a time you had to explain a complex technical concept to a non-technical person.",
+        a: "This evaluates your empathy, patience, and communication skills as an engineer:\n\n* **Situation:** *(e.g., 'Our marketing team wanted to understand why a specific database update was taking so long and delaying their email campaign launch.')*\n* **Task:** *(e.g., 'I had to explain our database indexing and migration process without using technical jargon like \"B+ Trees\" or \"schemas\".')*\n* **Action:** *(e.g., 'I used a simple analogy, comparing our database to a library. I explained that we were reorganizing our filing system so librarians could find books instantly instead of searching through every shelf sequentially.')*\n* **Result:** *(e.g., 'They understood the delay immediately and felt valued in the process. This taught me that using clear analogies is key to building strong collaboration across departments.')*",
+      },
+      {
+        id: 24,
+        q: "How do you handle a teammate who isn't pulling their weight?",
+        a: "Avoid being judgmental or gossiping behind their back. Show that you approach the situation with empathy, constructive communication, and a focus on team success:\n\n* **The Approach:** *(e.g., 'I start by assuming positive intent. Often, if a teammate's performance drops, they may be facing personal issues, struggling with a difficult task, or feeling burnt out.')*\n* **The Action:** *(e.g., 'I reach out for a casual 1-on-1 check-in. I ask how they are doing and if there's any technical blocker we can pair-program on to get them unstuck.')*\n* **The Outcome:** *(e.g., 'By focusing on collaboration rather than blame, we can usually identify the roadblock early and get things back on track, keeping our team dynamic supportive and productive.')*",
+      },
+      {
+        id: 25,
+        q: "What is your approach to estimating project timelines?",
+        a: "Under-estimating is a common engineering pitfall. Show that you use a realistic, structured estimation process:\n\n* **The Process:** *(e.g., 'I break large features down into smaller, bite-sized technical tasks. I estimate each task individually based on historical complexity.')*\n* **The Buffer:** *(e.g., 'I always add a small buffer (typically 20% to 30%) to account for unexpected technical challenges, like integration bugs or deployment blockers.')*\n* **Transparency:** *(e.g., 'I share these estimates with stakeholders transparently, explaining our assumptions and where the primary technical risks lie, which helps build trust and keep projects on track.')*",
+      },
+      {
+        id: 26,
+        q: "Tell me about a time you had to make a decision with incomplete information.",
+        a: "This evaluates your decision-making, analytical skills, and risk management under pressure:\n\n* **Situation:** *(e.g., 'Our primary API service experienced a sudden latency spike right before a major product release, and we couldn't pinpoint the exact cause immediately.')*\n* **Task:** *(e.g., 'We had to decide whether to delay the launch or proceed with a potential performance risk.')*\n* **Action:** *(e.g., 'I quickly gathered the performance metrics we did have and set up a temporary fallback server to handle excess traffic. I decided to proceed with the launch but kept our engineering team on high alert with automated performance triggers.')*\n* **Result:** *(e.g., 'The launch went smoothly. Our fallback server handled the traffic spikes successfully, and we found the root cause—a missing database index—the next day. This taught me to focus on building safe fallback options when dealing with incomplete data.')*",
+      },
+      {
+        id: 27,
+        q: "How do you define a successful project?",
+        a: "A great answer goes beyond simply saying 'the code compiled and shipped on time.' Tie success back to user value and team metrics:\n\n* **The Definition:** *(e.g., 'To me, a successful project meets three key goals: it delivers real, measurable value to the user, it is stable and maintainable for our engineering team, and it is shipped within a collaborative environment where our team learns and grows.')*\n* **The Impact:** *(e.g., 'Shipping on time is important, but a project is only truly successful if it solves the user's problem and can be easily maintained and updated by our team in the future.')*",
+      },
+      {
+        id: 28,
+        q: "Why should we hire you?",
+        a: "Summarize your entire interview pitch into a concise, confident, 30-second summary that connects your strengths directly to their team's needs:\n\n* **The Summary:** *(e.g., 'You should hire me because I bring a strong combination of React development experience and a collaborative, ownership mindset.')*\n* **The Alignment:** *(e.g., 'I don't just write code; I focus on building fast, scalable user experiences that solve real business problems. I am excited to bring my experience in frontend performance optimization to your team and help you build responsive web apps.')*",
+      },
+      {
+        id: 29,
+        q: "What would you do if you realized you made a mistake that went to production?",
+        a: "This is a direct test of your professional integrity, accountability, and panic management under pressure:\n\n* **Step 1: Immediate Ownership:** *(e.g., 'I don't panic or try to cover it up. I immediately alert my team and project manager so we can coordinate our response.')*\n* **Step 2: Rapid Containment:** *(e.g., 'I work to roll back the commit or deploy a quick hotfix to restore service as quickly as possible, prioritizing user experience.')*\n* **Step 3: Root Cause Review:** *(e.g., 'Once the system is stable, I coordinate a post-mortem review with my team to understand why our testing pipeline missed the bug and update our checks to prevent it from happening again.')*",
+      },
+      {
+        id: 30,
+        q: "Do you have any questions for us?",
+        a: "Always ask questions! It shows that you are highly engaged and evaluating them as much as they are evaluating you. Here are three high-impact questions you can ask:\n\n* **Question 1 (The Team):** *'What does a successful first 90 days look like for someone stepping into this role?'*\n* **Question 2 (The Culture):** *'How does your team handle technical debt and prioritize refactoring versus shipping new features?'*\n* **Question 3 (The Growth):** *'What is the biggest technical challenge your engineering team is currently working to solve?'*",
+      },
+    ],
+  },
+
   oops: {
     title: "Object-Oriented Programming",
     description:
