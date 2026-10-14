@@ -1,6 +1,25 @@
 @import "tailwindcss";
 
-@theme {
-  --color-slate-custom: #0f172a;
-  --color-accent-teal: #2dd4bf;
+@layer base {
+  html, body {
+    background-color: #000000;
+    color: #e5e5e5;
+    color-scheme: dark;
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #383838;
+  }
 }
