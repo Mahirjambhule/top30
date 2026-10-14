@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { topicsData } from "./data/topicsData";
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import TopicIcon from "./components/TopicIcon";
 import { ArrowLeft, ArrowRight, Search, Sparkles } from "lucide-react";
 
@@ -166,22 +167,59 @@ export default function App() {
                           {item.q}
                         </h4>
 
-                        {/* Beautifully styled Markdown Output Box in comfortable dark theme */}
-                        <div
-                          className="text-neutral-300 text-base leading-relaxed font-normal max-w-none 
-                          [&_strong]:text-teal-400 [&_strong]:font-semibold 
-                          [&_ul]:list-disc [&_ul]:ml-5 [&_ul]:space-y-1.5 [&_li]:mt-1.5
-                          [&_ol]:list-decimal [&_ol]:ml-5 [&_ol]:space-y-1.5
-                          [&_code]:bg-[#181818] [&_code]:text-teal-300 [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded-md [&_code]:border [&_code]:border-neutral-800 [&_code]:font-mono [&_code]:text-sm
-                          [&_pre]:bg-[#080808] [&_pre]:p-4 [&_pre]:rounded-xl [&_pre]:border [&_pre]:border-neutral-800 [&_pre]:overflow-x-auto [&_pre]:my-3
-                          [&_pre_code]:bg-transparent [&_pre_code]:border-0 [&_pre_code]:p-0 [&_pre_code]:text-neutral-200
-                          [&_table]:w-full [&_table]:my-4 [&_table]:border-collapse [&_table]:text-sm
-                          [&_th]:border [&_th]:border-neutral-800 [&_th]:p-2.5 [&_th]:bg-neutral-900/90 [&_th]:text-neutral-200 [&_th]:text-left
-                          [&_td]:border [&_td]:border-neutral-800 [&_td]:p-2.5 [&_td]:bg-[#0d0d0d] [&_td]:text-neutral-300
-                          [&_blockquote]:border-l-2 [&_blockquote]:border-teal-500/60 [&_blockquote]:pl-4 [&_blockquote]:py-1 [&_blockquote]:my-3 [&_blockquote]:text-neutral-400 [&_blockquote]:italic
-                          [&_p]:my-2.5"
-                        >
-                          <ReactMarkdown>{item.a}</ReactMarkdown>
+                        {/* Beautifully styled Markdown Output Box with Dedicated GFM Table Styling */}
+                        <div className="text-neutral-300 text-base leading-relaxed font-normal max-w-none">
+                          <ReactMarkdown
+                            remarkPlugins={[remarkGfm]}
+                            components={{
+                              table: ({ node, ...props }) => (
+                                <div className="markdown-table-wrapper">
+                                  <table className="markdown-table" {...props} />
+                                </div>
+                              ),
+                              thead: ({ node, ...props }) => <thead {...props} />,
+                              tbody: ({ node, ...props }) => <tbody {...props} />,
+                              th: ({ node, style, ...props }) => (
+                                <th style={style} {...props} />
+                              ),
+                              td: ({ node, style, ...props }) => (
+                                <td style={style} {...props} />
+                              ),
+                              tr: ({ node, ...props }) => <tr {...props} />,
+                              pre: ({ node, ...props }) => (
+                                <div className="overflow-x-auto my-4 rounded-xl border border-neutral-800 bg-[#080808] p-4">
+                                  <pre className="text-sm font-mono text-neutral-200 leading-relaxed" {...props} />
+                                </div>
+                              ),
+                              code: ({ node, className, children, ...props }) => {
+                                const isMultiline = typeof children === "string" && children.includes("\n");
+                                if (isMultiline || className) {
+                                  return (
+                                    <code className="font-mono text-xs sm:text-sm text-teal-200" {...props}>
+                                      {children}
+                                    </code>
+                                  );
+                                }
+                                return (
+                                  <code className="bg-[#181818] text-teal-300 px-1.5 py-0.5 rounded-md border border-neutral-800 font-mono text-xs sm:text-sm" {...props}>
+                                    {children}
+                                  </code>
+                                );
+                              },
+                              p: ({ node, ...props }) => <p className="my-2.5 leading-relaxed text-neutral-300" {...props} />,
+                              ul: ({ node, ...props }) => <ul className="list-disc ml-5 space-y-1.5 my-2.5 text-neutral-300" {...props} />,
+                              ol: ({ node, ...props }) => <ol className="list-decimal ml-5 space-y-1.5 my-2.5 text-neutral-300" {...props} />,
+                              li: ({ node, ...props }) => <li className="leading-relaxed" {...props} />,
+                              strong: ({ node, ...props }) => <strong className="font-semibold text-teal-400" {...props} />,
+                              blockquote: ({ node, ...props }) => (
+                                <blockquote className="border-l-2 border-teal-500/60 pl-4 py-1 my-3 text-neutral-400 italic bg-neutral-900/30 rounded-r-lg" {...props} />
+                              ),
+                              h3: ({ node, ...props }) => <h3 className="text-lg font-bold text-neutral-100 mt-5 mb-2" {...props} />,
+                              h4: ({ node, ...props }) => <h4 className="text-base font-bold text-neutral-200 mt-4 mb-1.5" {...props} />,
+                            }}
+                          >
+                            {item.a}
+                          </ReactMarkdown>
                         </div>
                       </div>
                     </div>
